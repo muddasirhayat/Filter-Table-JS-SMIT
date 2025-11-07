@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Filter Table - SMIT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Filter Table - SMIT</h1>
+    <p class="tagline">Search and Filter Products (Made in Karachi - PK)</p>
+
+    <div class="filters">
+      <input type="text" id="searchInput" placeholder="Search by name...">
+      <select id="categorySelect">
+        <option value="">All Categories</option>
+      </select>
+      <select id="typeSelect">
+        <option value="">All Types</option>
+      </select>
+    </div>
+
+    <table id="dataTable">
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Category</th>
+          <th>Type</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody">
+      </tbody>
+    </table>
+  </div>
+
+  <footer>
+    <p>Developed by Muddasir Hayat | Karachi, Pakistan</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
